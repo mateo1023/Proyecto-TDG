@@ -1,0 +1,48 @@
+@"
+# Datos
+data/
+dataset/
+*.csv
+*.json
+
+# Entorno virtual
+venv/
+env/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Modelos entrenados
+*.pth
+*.h5
+*.pkl
+
+# Outputs
+outputs/
+checkpoints/
+reports/
+
+# TODO Moodle - NO SUBIR NADA DE AQUÍ
+TDG_MOODLE/
+
+# Archivos comprimidos
+*.rar
+*.zip
+src.rar
+
+# IDEs
+.vscode/
+.idea/
+
+# Sistema
+.DS_Store
+Thumbs.db
+
+# Secretos
+.env
+*.key
+"@ | Out-File -FilePath ".gitignore" -Encoding utf8 -NoNewline
